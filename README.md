@@ -75,3 +75,5 @@ To send feedback on the project or other interaction that can be associated with
 
 ## License
 The license for the use of materials from this project can be viewed - [LICENSE](LICENSE).
+
+Logo for this project was generated using neural network [kandinsky 5.0](https://www.sberbank.com/promo/kandinsky/).
